@@ -1,0 +1,11 @@
+{
+  "allowFrom": [
+    "000000000000000000"
+  ],
+  "groups": {
+    "000000000000000000": {
+      "requireMention": true,
+      "allowFrom": []
+    }
+  }
+}

@@ -1,0 +1,14 @@
+.env
+access.json
+config.json
+.authmode
+state/
+drafts/
+lms-mirror/
+*.log
+*.pid
+*.bak
+*.tgz
+__pycache__/
+.pytest_cache/
+.venv/
