@@ -2,6 +2,8 @@
 
 **Feed your AI agent a Discord server.**
 
+![Alune preview](preview.png)
+
 Forwards Discord `@mentions`, replies, and DMs to an agent webhook, syncs university LMS files into Discord forum threads and Notion, and includes a safe admin CLI (`--dry-run` everywhere). All IDs and tokens here are placeholders.
 
 ## What's inside
